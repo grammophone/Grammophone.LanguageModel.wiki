@@ -4,7 +4,7 @@ It defines the abstract class `LanguageProvider`, a contract for providing resou
 
 ![Grammar model](http://s29.postimg.org/r3wzmc3d3/Grammar_model.png)
 
-`LanguageProvider` derivations should also provide a `SentenceBreaker` implementation which instructs the system how to separate sentences and the words in them, a `Syllabizer` implementation which brings words to the syllabic representation required by the system in order to facilitate machine learning of grammatical features as well as providing distance metrics between syllables, as shown in the following UML diagram:
+`LanguageProvider` derivations should also provide a `SentenceBreaker` implementation which instructs the system how to separate sentences and the words in them, plus a `Syllabizer` implementation which brings words to the syllabic representation required by the system in order to facilitate machine learning of grammatical features as well as providing distance metrics between syllables, as shown in the following UML diagram:
 
 ![Sentence, syllabic representation and handling](http://s27.postimg.org/kn7uwxdur/Sentence_and_syllabic_handling.png)
 
